@@ -82,6 +82,7 @@ function moveIndicator(link) {
   const outputEl = consoleRoot.querySelector('.console-output');
 
   const sequences = [
+    { prompt: 'plan route weather + Gemini travel tips', chips: ['Mapbox Route', 'Firebase Sync', 'Flutter + GetX'] },
     { prompt: 'generate interview kit from resume + job description', chips: ['Technical Qs', 'Behavioral Qs', 'Assessment Notes'] },
     { prompt: 'sync offline changes when connection returns', chips: ['Queue: 3 actions', 'Retry: backoff', 'Status: synced'] },
     { prompt: 'optimize dashboard for Lighthouse', chips: ['Bundle -42%', 'LCP 1.2s', 'Score: 98'] }

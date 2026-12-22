@@ -5,6 +5,42 @@
  */
 const PROJECTS = [
   {
+    id: "tripcast",
+    slug: "tripcast",
+    title: "TripCast",
+    eyebrow: "FLUTTER / MOBILE + AI",
+    category: "Mobile Application",
+    year: "2026",
+    featured: true,
+    role: "Mobile App Developer",
+    shortDescription: "Route-based weather forecasting, Mapbox journey planning, and Gemini AI travel recommendations in Flutter.",
+    description: "TripCast is a cross-platform Flutter mobile application for route-based weather forecasting, interactive journey planning, and AI-powered travel recommendations. Users can pick origins, destinations, and travel dates on Mapbox maps, inspect stop-by-stop weather forecasts, and save upcoming journeys to the cloud.",
+    problem: "Standard weather apps only show conditions for a single city, leaving travelers guessing what weather they will actually drive or travel through along a route.",
+    solution: "TripCast combines Mapbox route mapping with stop-level weather forecasts and Google Gemini AI recommendations, backed by Firebase Auth and Cloud Firestore so journeys stay synced.",
+    features: [
+      "Route-based and stop-by-stop weather forecasting",
+      "Interactive location selection and weather markers via Mapbox",
+      "AI-powered travel & packing recommendations using Google Gemini",
+      "Saved journeys and trip history synced with Cloud Firestore",
+      "Email/password and Google Sign-In via Firebase Auth",
+      "Push and local notification support with customizable preferences"
+    ],
+    technologies: ["Flutter", "Dart", "GetX", "Mapbox", "Firebase", "Gemini AI", "REST APIs"],
+    architectureHighlight: "Organized with GetX controllers, dedicated service layers for Mapbox, Firebase, Gemini AI, and weather endpoints, plus GetStorage for local state persistence.",
+    outcome: "A feature-complete Flutter travel companion combining real-time mapping, cloud persistence, and AI-assisted trip planning.",
+    image: "https://github.com/AqSa-55dev/TripCast_App/raw/main/screenshots/01_plan_journey.png",
+    screenshots: [
+      "https://github.com/AqSa-55dev/TripCast_App/raw/main/screenshots/01_plan_journey.png",
+      "https://github.com/AqSa-55dev/TripCast_App/raw/main/screenshots/02_choose_location.png",
+      "https://github.com/AqSa-55dev/TripCast_App/raw/main/screenshots/03_date_time.png",
+      "https://github.com/AqSa-55dev/TripCast_App/raw/main/screenshots/04_saved_journeys.png",
+      "https://github.com/AqSa-55dev/TripCast_App/raw/main/screenshots/05_profile.png"
+    ],
+    frameType: "phone",
+    githubUrl: "https://github.com/AqSa-55dev/TripCast_App",
+    liveUrl: null
+  },
+  {
     id: "intervai",
     slug: "intervai",
     title: "IntervAI",
@@ -38,11 +74,47 @@ const PROJECTS = [
     screenshots: [
       "https://github.com/AqSa-55dev/IntervAI/raw/main/public/screenshots/InterAI-home.png",
       "https://github.com/AqSa-55dev/IntervAI/raw/main/public/screenshots/InterAI-Input.png",
-      "https://github.com/AqSa-55dev/IntervAI/raw/main/public/screenshots/IntervAI-output.png"
+      "https://github.com/AqSa-55dev/IntervAI/raw/main/public/screenshots/InterAI-output.png"
     ],
     frameType: "browser",
     githubUrl: "https://github.com/AqSa-55dev/IntervAI",
     liveUrl: "https://interv-ai-olive.vercel.app"
+  },
+  {
+    id: "cinebox",
+    slug: "cinebox",
+    title: "CineBox",
+    eyebrow: "FLUTTER / REST API",
+    category: "Mobile Application",
+    year: "2026",
+    featured: true,
+    role: "Mobile App Developer",
+    shortDescription: "Dark-themed Flutter movie discovery app with GetX, JWT auth, debounced search, infinite scroll, and watchlist sync.",
+    description: "CineBox is a sleek, dark-themed Flutter movie discovery application powered by GetX, ScreenUtil, and a custom REST API. Users can authenticate with JWT, browse trending and popular movies, filter by genre, search in real time, inspect cast and details, submit star ratings and reviews, and manage a synced watchlist.",
+    problem: "Building a responsive, multi-screen mobile media app that keeps auth sessions, search queries, paginated feeds, and watchlist state in sync without sluggish UI updates.",
+    solution: "Implemented reactive state management and routing with GetX, persistent JWT sessions via GetStorage, debounced search queries, infinite-scroll pagination, and responsive sizing with ScreenUtil.",
+    features: [
+      "Register, login, and persistent JWT session management",
+      "Featured #1 Trending hero card, genre filter chips, and infinite-scroll popular list",
+      "Debounced real-time search by title, actor, or director",
+      "Full movie details with backdrop, cast list, runtime, and live watchlist toggle",
+      "Dynamic rating summary and interactive bottom sheet for 1–5 star reviews",
+      "Live synced watchlist with count badge and one-tap removal"
+    ],
+    technologies: ["Flutter", "Dart", "GetX", "GetStorage", "REST API", "JWT Auth", "ScreenUtil"],
+    outcome: "A polished mobile media experience demonstrating real-world REST API integration, authentication flows, and reactive state management in Flutter.",
+    image: "https://github.com/AqSa-55dev/cinebox-flutter/raw/main/screenshots/02_home.png",
+    screenshots: [
+      "https://github.com/AqSa-55dev/cinebox-flutter/raw/main/screenshots/01_login.png",
+      "https://github.com/AqSa-55dev/cinebox-flutter/raw/main/screenshots/02_home.png",
+      "https://github.com/AqSa-55dev/cinebox-flutter/raw/main/screenshots/03_search.png",
+      "https://github.com/AqSa-55dev/cinebox-flutter/raw/main/screenshots/04_watchlist.png",
+      "https://github.com/AqSa-55dev/cinebox-flutter/raw/main/screenshots/06_movie_detail_top.png",
+      "https://github.com/AqSa-55dev/cinebox-flutter/raw/main/screenshots/07_movie_detail_reviews.png"
+    ],
+    frameType: "phone",
+    githubUrl: "https://github.com/AqSa-55dev/cinebox-flutter",
+    liveUrl: null
   },
   {
     id: "field-ops",
@@ -82,6 +154,168 @@ const PROJECTS = [
     frameType: "browser",
     githubUrl: "https://github.com/AqSa-55dev/field-ops-pwa",
     liveUrl: "https://field-ops-pwa.netlify.app/"
+  },
+  {
+    id: "cafe-aroma",
+    slug: "cafe-aroma",
+    title: "Café Aroma",
+    eyebrow: "E-COMMERCE UI ENGINEERING",
+    category: "Café / Ordering Experience",
+    year: "2026",
+    featured: true,
+    role: "Frontend Developer",
+    shortDescription: "A polished café ordering experience — menu browsing, persistent cart state, and a full demo checkout flow.",
+    description: "Café Aroma is a modern, responsive café ordering experience built with Next.js, React, TypeScript and Tailwind CSS — a warm coffee-shop visual identity paired with menu browsing, category filtering, product cards, persistent cart state, and a frontend-only demo checkout flow.",
+    problem: "Building a genuinely production-feeling ordering flow — cart state, quantity controls, persistent storage, checkout — without a backend to lean on.",
+    solution: "The full ordering experience runs client-side: static local product data, cart state persisted to browser storage, and a demo checkout flow that mirrors a real purchase without processing real payments.",
+    features: [
+      "Menu browsing with category filters and search",
+      "Product cards with pricing and ratings",
+      "Add-to-cart with quantity controls and item removal",
+      "Cart persistence using browser storage",
+      "Order summary with subtotal and total",
+      "Frontend demo checkout flow",
+      "Responsive desktop and mobile layouts",
+      "Reusable React components"
+    ],
+    technologies: ["Next.js 16", "React", "TypeScript", "Tailwind CSS", "Lucide React", "Vercel"],
+    outcome: "A deliberately frontend-only build — no database, auth, or real payment processing — that still delivers the full feel of an e-commerce ordering flow, from menu to cart to checkout.",
+    image: "https://github.com/AqSa-55dev/cafe-aroma/raw/main/screenshots/hero.png",
+    screenshots: [
+      "https://github.com/AqSa-55dev/cafe-aroma/raw/main/screenshots/hero.png",
+      "https://github.com/AqSa-55dev/cafe-aroma/raw/main/screenshots/menu.png",
+      "https://github.com/AqSa-55dev/cafe-aroma/raw/main/screenshots/our-story.png",
+      "https://github.com/AqSa-55dev/cafe-aroma/raw/main/screenshots/cart.png"
+    ],
+    frameType: "browser",
+    githubUrl: "https://github.com/AqSa-55dev/cafe-aroma",
+    liveUrl: "https://cafe-aroma-alpha.vercel.app/"
+  },
+  {
+    id: "studynest",
+    slug: "studynest",
+    title: "StudyNest",
+    eyebrow: "FLUTTER / UI ARCHITECTURE",
+    category: "Mobile Application",
+    year: "2026",
+    featured: false,
+    role: "Mobile App Developer",
+    shortDescription: "Figma-inspired Flutter study session planner with overlapping Stack header stats and modal bottom-sheet scheduling.",
+    description: "StudyNest is a clean, modern Flutter application for planning and tracking study sessions. Built with a purple-and-orange design system, it helps students organize upcoming sessions, monitor pending vs. completed work, and track their completion rate.",
+    features: [
+      "Purple gradient login screen with password visibility toggle and loading state",
+      "Home dashboard with overlapping Total / Pending / Done stat cards",
+      "Modal bottom-sheet session creation with native date and time pickers",
+      "Empty state handling and status badges (Pending / Done)",
+      "Profile summary with completion rate calculation and logout reset"
+    ],
+    technologies: ["Flutter", "Dart", "Material Design", "Cupertino Icons"],
+    outcome: "Translates a custom Figma design system into structured, reusable Flutter screens and components.",
+    image: null,
+    screenshots: [],
+    frameType: "phone",
+    githubUrl: "https://github.com/AqSa-55dev/study_nest",
+    liveUrl: null
+  },
+  {
+    id: "nimbus-weather",
+    slug: "nimbus-weather",
+    title: "Nimbus Weather App",
+    eyebrow: "FLUTTER / WEATHER & PLACES",
+    category: "Mobile Application",
+    year: "2026",
+    featured: false,
+    role: "Mobile App Developer",
+    shortDescription: "Flutter weather and city-exploration app for browsing regions, multi-day forecasts, notable places, and saved favorites.",
+    description: "Nimbus is a Flutter weather and city-exploration mobile application for browsing regions, viewing current weather and multi-day forecasts, exploring notable city places, and saving favorite locations.",
+    features: [
+      "Authentication flow with local session storage",
+      "Explore cities and regions with structured data models",
+      "Detailed city weather conditions and multi-day forecasts",
+      "Notable city places discovery",
+      "Favorites list and profile management"
+    ],
+    technologies: ["Flutter", "Dart", "REST API", "Local Storage"],
+    outcome: "Demonstrates clean MVC-style separation across controllers, typed API models, services, and reusable Flutter views.",
+    image: null,
+    screenshots: [],
+    frameType: "phone",
+    githubUrl: "https://github.com/AqSa-55dev/Nimbus-weather-App",
+    liveUrl: null
+  },
+  {
+    id: "student-todo",
+    slug: "student-todo",
+    title: "Student To-Do Manager",
+    eyebrow: "FLUTTER / PRODUCTIVITY",
+    category: "Mobile Application",
+    year: "2026",
+    featured: false,
+    role: "Mobile App Developer",
+    shortDescription: "Flutter app for managing student profiles and to-do tasks with a clean, component-based UI.",
+    description: "A Flutter productivity application built for managing student profiles and daily to-do tasks with reusable custom buttons, text fields, and clean list editing flows.",
+    features: [
+      "Add, view, and edit student records",
+      "Task creation and to-do list management",
+      "Reusable custom button and text field components"
+    ],
+    technologies: ["Flutter", "Dart", "Material Design"],
+    outcome: "A foundational Flutter build focused on component reusability and multi-screen navigation.",
+    image: null,
+    screenshots: [],
+    frameType: "phone",
+    githubUrl: "https://github.com/AqSa-55dev/flutter-student-todo-app",
+    liveUrl: null
+  },
+  {
+    id: "safex-faq-assistant",
+    slug: "safex-faq-assistant",
+    title: "SafeX FAQ Assistant",
+    eyebrow: "RETRIEVAL / WIDGET UI",
+    category: "Web Widget",
+    year: "2026",
+    featured: false,
+    role: "Frontend Developer",
+    shortDescription: "Floating FAQ assistant widget powered by from-scratch TF-IDF + cosine similarity with source citations.",
+    description: "An embedded support chat widget for SafeX Solutions that scores user questions against a curated FAQ dataset using TF-IDF and cosine similarity implemented from scratch in vanilla JavaScript — returning grounded answers with source citations and confidence tiers.",
+    features: [
+      "Manual TF-IDF + cosine similarity engine in vanilla JS (zero dependencies)",
+      "Three confidence tiers: strong match, uncertain, and fallback",
+      "Source FAQ citation under every reply for transparency",
+      "Floating launcher, close/reopen toggle, reset, and 👍/👎 feedback capture"
+    ],
+    technologies: ["HTML5", "CSS3", "Vanilla JavaScript", "TF-IDF", "Netlify"],
+    outcome: "Deployed as a zero-backend static site on Netlify with deterministic, transparent retrieval.",
+    image: null,
+    screenshots: [],
+    frameType: "browser",
+    githubUrl: "https://github.com/AqSa-55dev/safex-faq-assistant",
+    liveUrl: "https://safex-faq-assistant.netlify.app/"
+  },
+  {
+    id: "northlane-consulting",
+    slug: "northlane-consulting",
+    title: "Northlane Consulting",
+    eyebrow: "MULTI-PAGE WEB DESIGN",
+    category: "Business Website",
+    year: "2026",
+    featured: false,
+    role: "Frontend Developer",
+    shortDescription: "5-page responsive consultancy website with custom design system, 3D tilt hero card, and security headers.",
+    description: "A 5-page responsive business website for Northlane Consulting (Home, About, Services, Work, Contact) built with semantic HTML, custom CSS Grid/Flexbox design tokens, interactive 3D hover tilt, scroll reveals, and validated contact forms.",
+    features: [
+      "5 cohesive pages with consistent design system and typography",
+      "Interactive 3D tilt-on-hover hero card and scroll-triggered reveals",
+      "Client-side form validation and keyboard-accessible focus states",
+      "Configured deployment security headers (CSP, X-Frame-Options, Referrer-Policy)"
+    ],
+    technologies: ["HTML5", "CSS3", "Vanilla JavaScript", "Netlify"],
+    outcome: "Deployed on Netlify as a fast, accessible, zero-framework multi-page business site.",
+    image: null,
+    screenshots: [],
+    frameType: "browser",
+    githubUrl: "https://github.com/AqSa-55dev/northlane-consulting-site",
+    liveUrl: "https://northlane-consulting.netlify.app/"
   },
   {
     id: "teyzix-analytics",
@@ -205,41 +439,5 @@ const PROJECTS = [
     frameType: "browser",
     githubUrl: "https://github.com/AqSa-55dev/SaaS_Dashboard",
     liveUrl: null
-  },
-  {
-    id: "cafe-aroma",
-    slug: "cafe-aroma",
-    title: "Café Aroma",
-    eyebrow: "E-COMMERCE UI ENGINEERING",
-    category: "Café / Ordering Experience",
-    year: "2026",
-    featured: true,
-    role: "Frontend Developer",
-    shortDescription: "A polished café ordering experience — menu browsing, persistent cart state, and a full demo checkout flow.",
-    description: "Café Aroma is a modern, responsive café ordering experience built with Next.js, React, TypeScript and Tailwind CSS — a warm coffee-shop visual identity paired with menu browsing, category filtering, product cards, persistent cart state, and a frontend-only demo checkout flow.",
-    problem: "Building a genuinely production-feeling ordering flow — cart state, quantity controls, persistent storage, checkout — without a backend to lean on.",
-    solution: "The full ordering experience runs client-side: static local product data, cart state persisted to browser storage, and a demo checkout flow that mirrors a real purchase without processing real payments.",
-    features: [
-      "Menu browsing with category filters and search",
-      "Product cards with pricing and ratings",
-      "Add-to-cart with quantity controls and item removal",
-      "Cart persistence using browser storage",
-      "Order summary with subtotal and total",
-      "Frontend demo checkout flow",
-      "Responsive desktop and mobile layouts",
-      "Reusable React components"
-    ],
-    technologies: ["Next.js 16", "React", "TypeScript", "Tailwind CSS", "Lucide React", "Vercel"],
-    outcome: "A deliberately frontend-only build — no database, auth, or real payment processing — that still delivers the full feel of an e-commerce ordering flow, from menu to cart to checkout.",
-    image: "https://github.com/AqSa-55dev/cafe-aroma/raw/main/screenshots/hero.png",
-    screenshots: [
-      "https://github.com/AqSa-55dev/cafe-aroma/raw/main/screenshots/hero.png",
-      "https://github.com/AqSa-55dev/cafe-aroma/raw/main/screenshots/menu.png",
-      "https://github.com/AqSa-55dev/cafe-aroma/raw/main/screenshots/our-story.png",
-      "https://github.com/AqSa-55dev/cafe-aroma/raw/main/screenshots/cart.png"
-    ],
-    frameType: "browser",
-    githubUrl: "https://github.com/AqSa-55dev/cafe-aroma",
-    liveUrl: "https://cafe-aroma-alpha.vercel.app/"
   }
 ];

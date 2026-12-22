@@ -268,6 +268,30 @@ const PROJECTS = [
     liveUrl: null
   },
   {
+    id: "safex-ai-automation",
+    slug: "safex-ai-automation",
+    title: "SafeX AI Automation",
+    eyebrow: "LANDING PAGE / SAFEX INTERNSHIP",
+    category: "Business Landing Page",
+    year: "2026",
+    featured: false,
+    role: "Web Developer Intern",
+    shortDescription: "Responsive landing page for SafeX Solutions showcasing AI chatbots, workflow automation, and consultation booking.",
+    description: "Built during the SafeX Solutions internship, this responsive marketing site presents SafeX Solutions' AI automation services for small businesses — including chatbots, workflow automation, smart document handling, and a consultation booking flow.",
+    features: [
+      "Sticky translucent navigation bar and responsive layout",
+      "Service breakdown for chatbots, workflow automation, and document handling",
+      "Consultation booking form with dedicated confirmation page (thanks.html)"
+    ],
+    technologies: ["HTML5", "CSS3", "Responsive Design"],
+    outcome: "Delivered a clean, fast-loading business landing page tailored for small-business AI automation leads.",
+    image: null,
+    screenshots: [],
+    frameType: "browser",
+    githubUrl: "https://github.com/AqSa-55dev/safex-ai-automation",
+    liveUrl: null
+  },
+  {
     id: "safex-faq-assistant",
     slug: "safex-faq-assistant",
     title: "SafeX FAQ Assistant",
@@ -275,7 +299,7 @@ const PROJECTS = [
     category: "Web Widget",
     year: "2026",
     featured: false,
-    role: "Frontend Developer",
+    role: "Web Developer Intern",
     shortDescription: "Floating FAQ assistant widget powered by from-scratch TF-IDF + cosine similarity with source citations.",
     description: "An embedded support chat widget for SafeX Solutions that scores user questions against a curated FAQ dataset using TF-IDF and cosine similarity implemented from scratch in vanilla JavaScript — returning grounded answers with source citations and confidence tiers.",
     features: [
@@ -300,7 +324,7 @@ const PROJECTS = [
     category: "Business Website",
     year: "2026",
     featured: false,
-    role: "Frontend Developer",
+    role: "Web Developer Intern",
     shortDescription: "5-page responsive consultancy website with custom design system, 3D tilt hero card, and security headers.",
     description: "A 5-page responsive business website for Northlane Consulting (Home, About, Services, Work, Contact) built with semantic HTML, custom CSS Grid/Flexbox design tokens, interactive 3D hover tilt, scroll reveals, and validated contact forms.",
     features: [

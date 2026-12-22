@@ -285,8 +285,8 @@ const PROJECTS = [
     ],
     technologies: ["HTML5", "CSS3", "Responsive Design"],
     outcome: "Delivered a clean, fast-loading business landing page tailored for small-business AI automation leads.",
-    image: null,
-    screenshots: [],
+    image: "projects/safex-ai-automation/home.jpg",
+    screenshots: ["projects/safex-ai-automation/home.jpg"],
     frameType: "browser",
     githubUrl: "https://github.com/AqSa-55dev/safex-ai-automation",
     liveUrl: null

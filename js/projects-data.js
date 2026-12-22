@@ -310,8 +310,8 @@ const PROJECTS = [
     ],
     technologies: ["HTML5", "CSS3", "Vanilla JavaScript", "TF-IDF", "Netlify"],
     outcome: "Deployed as a zero-backend static site on Netlify with deterministic, transparent retrieval.",
-    image: null,
-    screenshots: [],
+    image: "projects/safex-faq-assistant/home.jpg",
+    screenshots: ["projects/safex-faq-assistant/home.jpg"],
     frameType: "browser",
     githubUrl: "https://github.com/AqSa-55dev/safex-faq-assistant",
     liveUrl: "https://safex-faq-assistant.netlify.app/"
@@ -335,8 +335,8 @@ const PROJECTS = [
     ],
     technologies: ["HTML5", "CSS3", "Vanilla JavaScript", "Netlify"],
     outcome: "Deployed on Netlify as a fast, accessible, zero-framework multi-page business site.",
-    image: null,
-    screenshots: [],
+    image: "projects/northlane-consulting/home.png",
+    screenshots: ["projects/northlane-consulting/home.png"],
     frameType: "browser",
     githubUrl: "https://github.com/AqSa-55dev/northlane-consulting-site",
     liveUrl: "https://northlane-consulting.netlify.app/"

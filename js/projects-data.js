@@ -28,15 +28,16 @@ const PROJECTS = [
     technologies: ["Flutter", "Dart", "GetX", "Mapbox", "Firebase", "Gemini AI", "REST APIs"],
     architectureHighlight: "Organized with GetX controllers, dedicated service layers for Mapbox, Firebase, Gemini AI, and weather endpoints, plus GetStorage for local state persistence.",
     outcome: "A feature-complete Flutter travel companion combining real-time mapping, cloud persistence, and AI-assisted trip planning.",
-    image: "https://github.com/AqSa-55dev/TripCast_App/raw/main/screenshots/01_plan_journey.png",
+    image: "projects/tripcast/showcase.jpg",
     screenshots: [
+      "projects/tripcast/showcase.jpg",
       "https://github.com/AqSa-55dev/TripCast_App/raw/main/screenshots/01_plan_journey.png",
       "https://github.com/AqSa-55dev/TripCast_App/raw/main/screenshots/02_choose_location.png",
       "https://github.com/AqSa-55dev/TripCast_App/raw/main/screenshots/03_date_time.png",
       "https://github.com/AqSa-55dev/TripCast_App/raw/main/screenshots/04_saved_journeys.png",
       "https://github.com/AqSa-55dev/TripCast_App/raw/main/screenshots/05_profile.png"
     ],
-    frameType: "phone",
+    frameType: "browser",
     githubUrl: "https://github.com/AqSa-55dev/TripCast_App",
     liveUrl: null
   },

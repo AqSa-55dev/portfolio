@@ -212,9 +212,15 @@ const PROJECTS = [
     ],
     technologies: ["Flutter", "Dart", "Material Design", "Cupertino Icons"],
     outcome: "Translates a custom Figma design system into structured, reusable Flutter screens and components.",
-    image: null,
-    screenshots: [],
-    frameType: "phone",
+    image: "projects/studynest/showcase.jpg",
+    screenshots: [
+      "projects/studynest/showcase.jpg",
+      "https://github.com/AqSa-55dev/study_nest/raw/main/screenshots/studynestlogin.JPG",
+      "https://github.com/AqSa-55dev/study_nest/raw/main/screenshots/studynestHome.JPG",
+      "https://github.com/AqSa-55dev/study_nest/raw/main/screenshots/studynestNewSession.JPG",
+      "https://github.com/AqSa-55dev/study_nest/raw/main/screenshots/studynestProfile.JPG"
+    ],
+    frameType: "browser",
     githubUrl: "https://github.com/AqSa-55dev/study_nest",
     liveUrl: null
   },

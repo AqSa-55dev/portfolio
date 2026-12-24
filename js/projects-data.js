@@ -199,7 +199,7 @@ const PROJECTS = [
     eyebrow: "FLUTTER / UI ARCHITECTURE",
     category: "Mobile Application",
     year: "2026",
-    featured: false,
+    featured: true,
     role: "Mobile App Developer",
     shortDescription: "Figma-inspired Flutter study session planner with overlapping Stack header stats and modal bottom-sheet scheduling.",
     description: "StudyNest is a clean, modern Flutter application for planning and tracking study sessions. Built with a purple-and-orange design system, it helps students organize upcoming sessions, monitor pending vs. completed work, and track their completion rate.",

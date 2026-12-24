@@ -250,5 +250,59 @@ if (featuredWrap && typeof PROJECTS !== 'undefined') {
 
   // Re-observe newly injected reveal elements
   document.querySelectorAll('.project-card.reveal').forEach(el => revealObserver.observe(el));
-  // Re-bind magnetic effect to newly injected action links styled as buttons (skip — actions are text links, not .btn)
+}
+
+// ---------- 3D Card Tilt & Specular Glare (desktop, pointer:fine only) ----------
+function attach3DTilt(selector, maxTilt = 6, lift = 6) {
+  if (!finePointer || reducedMotion) return;
+  document.querySelectorAll(selector).forEach(card => {
+    let rafId = null;
+    card.addEventListener('mousemove', (e) => {
+      const rect = card.getBoundingClientRect();
+      const px = (e.clientX - rect.left) / rect.width;
+      const py = (e.clientY - rect.top) / rect.height;
+      const rx = (0.5 - py) * maxTilt * 2;
+      const ry = (px - 0.5) * maxTilt * 2;
+      if (rafId) cancelAnimationFrame(rafId);
+      rafId = requestAnimationFrame(() => {
+        card.style.setProperty('--glare-x', `${(px * 100).toFixed(1)}%`);
+        card.style.setProperty('--glare-y', `${(py * 100).toFixed(1)}%`);
+        card.style.transform = `perspective(1000px) rotateX(${rx.toFixed(2)}deg) rotateY(${ry.toFixed(2)}deg) translateY(-${lift}px)`;
+      });
+    }, { passive: true });
+    card.addEventListener('mouseleave', () => {
+      if (rafId) cancelAnimationFrame(rafId);
+      card.style.transform = '';
+    });
+  });
+}
+
+attach3DTilt('.project-card', 4.5, 6);
+attach3DTilt('.skill-card', 6, 4);
+attach3DTilt('.service-card', 6, 4);
+
+// ---------- 3D Hero Console Parallax ----------
+const heroVisual = document.querySelector('.hero-visual');
+const aiConsole = document.querySelector('.ai-console');
+if (heroVisual && aiConsole && finePointer && !reducedMotion) {
+  let heroRaf = null;
+  heroVisual.addEventListener('mousemove', (e) => {
+    const rect = heroVisual.getBoundingClientRect();
+    const px = (e.clientX - rect.left) / rect.width;
+    const py = (e.clientY - rect.top) / rect.height;
+    const rx = (0.5 - py) * 10;
+    const ry = (px - 0.5) * 12;
+    if (heroRaf) cancelAnimationFrame(heroRaf);
+    heroRaf = requestAnimationFrame(() => {
+      heroVisual.style.setProperty('--mx', `${(px * 100).toFixed(1)}%`);
+      heroVisual.style.setProperty('--my', `${(py * 100).toFixed(1)}%`);
+      aiConsole.style.animation = 'none';
+      aiConsole.style.transform = `rotateX(${rx.toFixed(2)}deg) rotateY(${ry.toFixed(2)}deg) translateZ(14px)`;
+    });
+  }, { passive: true });
+  heroVisual.addEventListener('mouseleave', () => {
+    if (heroRaf) cancelAnimationFrame(heroRaf);
+    aiConsole.style.transform = '';
+    aiConsole.style.animation = '';
+  });
 }

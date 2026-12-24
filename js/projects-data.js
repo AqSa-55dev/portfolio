@@ -244,9 +244,9 @@ const PROJECTS = [
     ],
     technologies: ["Flutter", "Dart", "REST API", "Local Storage"],
     outcome: "Demonstrates clean MVC-style separation across controllers, typed API models, services, and reusable Flutter views.",
-    image: null,
-    screenshots: [],
-    frameType: "phone",
+    image: "projects/nimbus-weather/showcase.jpg",
+    screenshots: ["projects/nimbus-weather/showcase.jpg"],
+    frameType: "browser",
     githubUrl: "https://github.com/AqSa-55dev/Nimbus-weather-App",
     liveUrl: null
   },
